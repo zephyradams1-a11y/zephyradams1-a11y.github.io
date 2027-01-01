@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Preview NightLab's Windows lighting effects on a simulated keyboard. No hardware, Riot account or download required.">
+<title>NightLab — VALORANT lighting preview</title>
+<link rel="icon" href="mark.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="effects.css">
+</head>
+<body>
+<header><a class="brand" href="./"><img src="mark.png" width="36" height="36" alt="">NightLab</a>
+<nav aria-label="Sections"><a href="#app">Windows app</a><a href="#flow">Player flow</a><a href="#privacy">Privacy</a></nav></header>
+<main>
+<section class="hero" aria-labelledby="title">
+<div class="flag"><span></span> VALORANT &nbsp; / &nbsp; Interactive prototype</div>
+<h1 id="title">Light up the <em>win.</em></h1>
+<p>Try a match celebration on a virtual keyboard. NightLab brings game lighting to Windows desktops.</p>
+<fieldset>
+<legend class="sr">Choose a simulated lighting effect or stop playback</legend>
+<input type="radio" name="look" id="e0" checked><label for="e0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0ZM7 6H3v1q0 5 5 5m9-6h4v1q0 5-5 5M12 14v6m-4 0h8"/></svg>Victory</label>
+<input type="radio" name="look" id="e1"><label for="e1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 8 7m1 10 5-10m1 10 5-10"/></svg>Triple kill</label>
+<input type="radio" name="look" id="e2"><label for="e2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5Z"/></svg>4K clutch</label>
+<input type="radio" name="look" id="off"><label for="off"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor" stroke="none"/></svg>Stop</label>
+<div class="stage">
+<div class="board" aria-hidden="true">
+<i class="p0" style="left:0%;top:0%;width:4.529%;height:16.667%"></i>
+<i class="p1" style="left:8.152%;top:0%;width:4.529%;height:16.667%"></i>
+<i class="p2" style="left:12.681%;top:0%;width:4.529%;height:16.667%"></i>
+<i class="p3" style="left:17.21%;top:0%;width:4.529%;height:16.667%"></i>
+<i class="p4" style="left:21.739%;top:0%;width:4.529%;height:16.667%"></i>
+<i class="p5" style="left:28.986%;top:0%;width:4.529%;height:16.667%"></i>
+<i class="p6" style="left:33.514%;top:0%;width:4.529%;height:16.667%"></i>
+<i class="p7" style="left:38.043%;top:0%;width:4.529%;height:16.667%"></i>
+<i class="p8" style="left:42.572%;top:0%;width:4.529%;height:16.667%"></i>
+<i class="p9" style="left:49.819%;top:0%;width:4.529%;height:16.667%"></i>
+<i class="p10" style="left:54.348%;top:0%;width:4.529%;height:16.667%"></i>
+<i class="p11" style="left:58.877%;top:0%;width:4.529%;height:16.667%"></i>
+<i class="p12" style="left:63.406%;top:0%;width:4.529%;height:16.667%"></i>
+<i class="p13" style="left:0%;top:16.667%;width:4.529%;height:16.667%"></i>
+<i class="p14" style="left:4.529%;top:16.667%;width:4.529%;height:16.667%"></i>
+<i class="p15" style="left:9.058%;top:16.667%;width:4.529%;height:16.667%"></i>
+<i class="p16" style="left:13.587%;top:16.667%;width:4.529%;height:16.667%"></i>
+<i class="p17" style="left:18.116%;top:16.667%;width:4.529%;height:16.667%"></i>
+<i class="p18" style="left:22.645%;top:16.667%;width:4.529%;height:16.667%"></i>
+<i class="p19" style="left:27.174%;top:16.667%;width:4.529%;height:16.667%"></i>
+<i class="p20" style="left:31.703%;top:16.667%;width:4.529%;height:16.667%"></i>
+<i class="p21" style="left:36.232%;top:16.667%;width:4.529%;height:16.667%"></i>
+<i class="p22" style="left:40.761%;top:16.667%;width:4.529%;height:16.667%"></i>
+<i class="p23" style="left:45.29%;top:16.667%;width:4.529%;height:16.667%"></i>
+<i class="p24" style="left:49.819%;top:16.667%;width:4.529%;height:16.667%"></i>
+<i class="p25" style="left:54.348%;top:16.667%;width:4.529%;height:16.667%"></i>
+<i class="p26" style="left:58.877%;top:16.667%;width:9.058%;height:16.667%"></i>
+<i class="p27" style="left:0%;top:33.333%;width:6.793%;height:16.667%"></i>
+<i class="p28" style="left:6.793%;top:33.333%;width:4.529%;height:16.667%"></i>
+<i class="p29" style="left:11.322%;top:33.333%;width:4.529%;height:16.667%"></i>
+<i class="p30" style="left:15.851%;top:33.333%;width:4.529%;height:16.667%"></i>
+<i class="p31" style="left:20.38%;top:33.333%;width:4.529%;height:16.667%"></i>
+<i class="p32" style="left:24.909%;top:33.333%;width:4.529%;height:16.667%"></i>
+<i class="p33" style="left:29.438%;top:33.333%;width:4.529%;height:16.667%"></i>
+<i class="p34" style="left:33.967%;top:33.333%;width:4.529%;height:16.667%"></i>
+<i class="p35" style="left:38.496%;top:33.333%;width:4.529%;height:16.667%"></i>
+<i class="p36" style="left:43.025%;top:33.333%;width:4.529%;height:16.667%"></i>
+<i class="p37" style="left:47.554%;top:33.333%;width:4.529%;height:16.667%"></i>
+<i class="p38" style="left:52.083%;top:33.333%;width:4.529%;height:16.667%"></i>
+<i class="p39" style="left:56.612%;top:33.333%;width:4.529%;height:16.667%"></i>
+<i class="p40" style="left:61.141%;top:33.333%;width:6.793%;height:16.667%"></i>
+<i class="p41" style="left:0%;top:50%;width:7.926%;height:16.667%"></i>
+<i class="p42" style="left:7.926%;top:50%;width:4.529%;height:16.667%"></i>
+<i class="p43" style="left:12.455%;top:50%;width:4.529%;height:16.667%"></i>
+<i class="p44" style="left:16.984%;top:50%;width:4.529%;height:16.667%"></i>
+<i class="p45" style="left:21.513%;top:50%;width:4.529%;height:16.667%"></i>
+<i class="p46" style="left:26.042%;top:50%;width:4.529%;height:16.667%"></i>
+<i class="p47" style="left:30.571%;top:50%;width:4.529%;height:16.667%"></i>
+<i class="p48" style="left:35.1%;top:50%;width:4.529%;height:16.667%"></i>
+<i class="p49" style="left:39.629%;top:50%;width:4.529%;height:16.667%"></i>
+<i class="p50" style="left:44.158%;top:50%;width:4.529%;height:16.667%"></i>
+<i class="p51" style="left:48.687%;top:50%;width:4.529%;height:16.667%"></i>
+<i class="p52" style="left:53.216%;top:50%;width:4.529%;height:16.667%"></i>
+<i class="p53" style="left:57.745%;top:50%;width:10.19%;height:16.667%"></i>
+<i class="p54" style="left:0%;top:66.667%;width:10.19%;height:16.667%"></i>
+<i class="p55" style="left:10.19%;top:66.667%;width:4.529%;height:16.667%"></i>
+<i class="p56" style="left:14.719%;top:66.667%;width:4.529%;height:16.667%"></i>
+<i class="p57" style="left:19.248%;top:66.667%;width:4.529%;height:16.667%"></i>
+<i class="p58" style="left:23.777%;top:66.667%;width:4.529%;height:16.667%"></i>
+<i class="p59" style="left:28.306%;top:66.667%;width:4.529%;height:16.667%"></i>
+<i class="p60" style="left:32.835%;top:66.667%;width:4.529%;height:16.667%"></i>
+<i class="p61" style="left:37.364%;top:66.667%;width:4.529%;height:16.667%"></i>
+<i class="p62" style="left:41.893%;top:66.667%;width:4.529%;height:16.667%"></i>
+<i class="p63" style="left:46.422%;top:66.667%;width:4.529%;height:16.667%"></i>
+<i class="p64" style="left:50.951%;top:66.667%;width:4.529%;height:16.667%"></i>
+<i class="p65" style="left:55.48%;top:66.667%;width:12.455%;height:16.667%"></i>
+<i class="p66" style="left:0%;top:83.333%;width:5.661%;height:16.667%"></i>
+<i class="p67" style="left:5.661%;top:83.333%;width:5.661%;height:16.667%"></i>
+<i class="p68" style="left:11.322%;top:83.333%;width:5.661%;height:16.667%"></i>
+<i class="p69" style="left:16.984%;top:83.333%;width:28.306%;height:16.667%"></i>
+<i class="p70" style="left:45.29%;top:83.333%;width:5.661%;height:16.667%"></i>
+<i class="p71" style="left:50.951%;top:83.333%;width:5.661%;height:16.667%"></i>
+<i class="p72" style="left:56.612%;top:83.333%;width:5.661%;height:16.667%"></i>
+<i class="p73" style="left:62.274%;top:83.333%;width:5.661%;height:16.667%"></i>
+<i class="p74" style="left:68.841%;top:0%;width:4.529%;height:16.667%"></i>
+<i class="p75" style="left:68.841%;top:16.667%;width:4.529%;height:16.667%"></i>
+<i class="p76" style="left:68.841%;top:33.333%;width:4.529%;height:16.667%"></i>
+<i class="p77" style="left:68.841%;top:83.333%;width:4.529%;height:16.667%"></i>
+<i class="p78" style="left:83.333%;top:16.667%;width:4.167%;height:16.667%"></i>
+<i class="p79" style="left:83.333%;top:33.333%;width:4.167%;height:16.667%"></i>
+<i class="p80" style="left:83.333%;top:50%;width:4.167%;height:16.667%"></i>
+<i class="p81" style="left:83.333%;top:66.667%;width:4.167%;height:16.667%"></i>
+<i class="p82" style="left:73.37%;top:0%;width:4.529%;height:16.667%"></i>
+<i class="p83" style="left:73.37%;top:16.667%;width:4.529%;height:16.667%"></i>
+<i class="p84" style="left:73.37%;top:33.333%;width:4.529%;height:16.667%"></i>
+<i class="p85" style="left:73.37%;top:83.333%;width:4.529%;height:16.667%"></i>
+<i class="p86" style="left:87.5%;top:16.667%;width:4.167%;height:16.667%"></i>
+<i class="p87" style="left:87.5%;top:33.333%;width:4.167%;height:16.667%"></i>
+<i class="p88" style="left:87.5%;top:50%;width:4.167%;height:16.667%"></i>
+<i class="p89" style="left:87.5%;top:66.667%;width:4.167%;height:16.667%"></i>
+<i class="p90" style="left:77.899%;top:0%;width:4.529%;height:16.667%"></i>
+<i class="p91" style="left:77.899%;top:16.667%;width:4.529%;height:16.667%"></i>
+<i class="p92" style="left:77.899%;top:33.333%;width:4.529%;height:16.667%"></i>
+<i class="p93" style="left:77.899%;top:83.333%;width:4.529%;height:16.667%"></i>
+<i class="p94" style="left:91.667%;top:16.667%;width:4.167%;height:16.667%"></i>
+<i class="p95" style="left:91.667%;top:33.333%;width:4.167%;height:16.667%"></i>
+<i class="p96" style="left:91.667%;top:50%;width:4.167%;height:16.667%"></i>
+<i class="p97" style="left:91.667%;top:66.667%;width:4.167%;height:16.667%"></i>
+<i class="p98" style="left:73.37%;top:66.667%;width:4.529%;height:16.667%"></i>
+<i class="p99" style="left:83.333%;top:0%;width:4.167%;height:16.667%"></i>
+<i class="p100" style="left:87.5%;top:0%;width:4.167%;height:16.667%"></i>
+<i class="p101" style="left:91.667%;top:0%;width:4.167%;height:16.667%"></i>
+<i class="p102" style="left:95.833%;top:0%;width:4.167%;height:16.667%"></i>
+<i class="p103" style="left:95.833%;top:16.667%;width:4.167%;height:16.667%"></i>
+<i class="p104" style="left:95.833%;top:33.333%;width:4.167%;height:33.333%"></i>
+<i class="p105" style="left:95.833%;top:66.667%;width:4.167%;height:33.333%"></i>
+<i class="p106" style="left:83.333%;top:83.333%;width:8.333%;height:16.667%"></i>
+<i class="p107" style="left:91.667%;top:83.333%;width:4.167%;height:16.667%"></i>
+
+</div>
+<p class="caption"><span class="a">Victory · A gold celebration across the board</span><span class="b">Triple kill · Three alternating light waves</span><span class="c">4K clutch · Four sweeps and a violet-gold finish</span><span class="d">Preview stopped · Pick an effect to play it</span></p>
+</div>
+</fieldset>
+<p class="hint">Simulated results only. No game connection or sign-in. <span class="motion">Effects loop until you press Stop.</span><span class="still">Reduced motion is on. Each effect shows a still frame.</span></p>
+</section>
+<section class="detail" id="app">
+<div class="copy"><div class="flag">Windows &nbsp; / &nbsp; Preview today</div>
+<h2>Find your look.</h2>
+<p>NightLab coordinates lighting across compatible keyboards, mice, mouse pads and other devices. This prototype shows the VALORANT experience with simulated hardware.</p>
+<ol>
+<li>Choose <strong>Games → VALORANT → Game effects</strong>.</li>
+<li>Pick an effect to preview it. <strong>Change look</strong> lets you try another animation and save your choice locally.</li>
+<li>Use <strong>Stop</strong> to end a preview, or turn off game lighting from the game page.</li>
+</ol>
+<p class="hint">The Windows prototype can react to game focus. Optional speaker and display controls provide ambience. Automatic VALORANT match results are disabled.</p>
+</div>
+<a class="screen" href="desktop.png" aria-label="Open the full NightLab Windows screenshot"><img src="desktop.png" width="958" height="1471" loading="lazy" alt="Windows Game effects page showing preview-only VALORANT outcomes, Change look and Stop"><span>Open full screenshot ↗</span></a>
+</section>
+<section class="flow" id="flow">
+<div class="flag">Proposed &nbsp; / &nbsp; Pending Riot review</div>
+<h2>After the match.</h2>
+<p class="lede">Automatic celebrations would be optional. Here’s how they would work if approved.</p>
+<div class="steps">
+<article><div>01</div><h3>Choose to connect</h3><p>Before linking, the player would see what information is shared and a notice that linking makes player data public. Riot Sign On would handle authorization. Declining keeps manual previews available.</p></article>
+<article><div>02</div><h3>Celebrate a result</h3><p>An approved service would check the linked player’s completed match once a result is available. The app would receive a lighting cue, play it once and restore the previous scene. No scouting or live tactical alerts.</p></article>
+<article><div>03</div><h3>Stay in control</h3><p>Players could stop the lights or disconnect their account and remove access. The feature would exclude unlinked players and never display other players’ stats. Individual play effects are examples only.</p></article>
+</div>
+</section>
+<section class="legal" aria-label="Site policies">
+<section id="privacy"><h3>Privacy notice</h3><p>This free preview runs in your browser. NightLab collects no Riot IDs, sign-in details, gameplay, audio, screenshots or device data on this page. This site sets no tracking cookies, runs no analytics and sends no preview choices to NightLab. Your browser may cache static files.</p><p>GitHub Pages serves the website and may log technical information including your IP address for security. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>. This notice covers the web prototype. Any future account connection would require a separate notice and opt-in before use.</p></section>
+<section id="terms"><h3>Prototype terms of use</h3><p>This public demo is free for personal preview and product evaluation. You can use it without an account, installation or purchase. Results are simulated. Device layouts and real colors may vary. The demo provides no live access to Riot services and makes no promise of future availability or approval.</p><p>Use the preview lawfully. Respect the rights of NightLab and the owners of third-party names and marks. You can stop the animation or close this page at any time. These terms cover this web preview only.</p></section>
+</section>
+</main>
+<footer><strong>NightLab</strong><p>NightLab isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p><div><a href="#privacy">Privacy</a><a href="#terms">Terms of use</a></div></footer>
+</body>
+</html>
